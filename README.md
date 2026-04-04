@@ -1,5 +1,8 @@
 # Finance Dashboard Backend
 
+## API Documentation
+Open `docs/index.html` in your browser to view the full interactive API docs.
+
 A production-ready REST API backend for a finance dashboard system, featuring role-based access control, financial record management, and summary analytics.
 
 ---
